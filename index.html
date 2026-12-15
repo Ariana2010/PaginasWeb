@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Andrea Catalina Montoya Castaño" />
+    <link rel="icon" href="ico-foto-de-perfil.png" type="image/png" />
+    <title>Mi página web - autoaprendizaje</title>
+  </head>
+
+  <body>
+    <header id="cabecera-global">
+      <h1>AUTOAPRENDIZAJE</h1>
+      <p class="subtítulo">HTML, CSS y Lenguajes de guión</p>
+      <nav aria-label="navegación principal">
+        <ul>
+          <li><a href="#noticias">Noticias</a></li>
+          <li><a href="#cursos">Cursos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="noticias">
+        <h2>NOTICIAS</h2>
+        <article>
+          <h3>Título del artículo</h3>
+          <p>Como se pone fecha/autor y resumen en un artículo.</p>
+        </article>
+        <article>
+          <h3>Título del artículo</h3>
+          <p>Como se pone fecha/autor y resumen en un artículo.</p>
+        </article>
+      </section>
+
+      <section id="cursos">
+        <h2>CURSOS y RECURSOS</h2>
+        <ol>
+          <li><a href="#desde-cero">Como crear un curso desde cero.</a></li>
+          <li><a href="#lista-recursos">Listando recursos.</a></li>
+          <li>
+            <a href="#que-son-tar-semanticas"
+              >Que son las tarjetas semánticas.</a
+            >
+          </li>
+        </ol>
+
+        <article>
+          <header>
+            <h3>Cómo estructurar fecha, autor y resumen en un artículo</h3>
+            <p>
+              Por <span class="autor">Andrea Catalina Montoya Castaño</span> ·
+              <time datetime="2026-12-14">14 de diciembre de 2026</time>
+            </p>
+          </header>
+          <p>Resumen breve de la noticia o apunte técnico.</p>
+        </article>
+
+        <article id="desde-cero">
+          <h3>Como crear un curso desde cero</h3>
+
+          <p>Contenido del curso, desarrollo.</p>
+
+          <p>
+            Es mejor usar una etiqueta de párrafo par un subtítulo, cuando no es
+            una subsección formal, y reservar la etiqueta h2 pra las secciones
+            principales (NOTICIAS, CURSOS y RECURSOS, CONTACTO).
+          </p>
+        </article>
+
+        <article id="lista-recursos">
+          <h3>Listando recursos</h3>
+          <p>Contenido del curso, desarrollo.</p>
+        </article>
+
+        <article id="que-son-tar-semanticas">
+          <h3>Que son las tarjetas semánticas.</h3>
+          <p>Contenido del curso, desarrollo.</p>
+        </article>
+      </section>
+
+      <section id="contacto" aria-live="polite">
+        <h2>Contacto</h2>
+        <form action="#">Crear formulario</form>
+        <h2>Inscribete</h2>
+        <p>
+          Crear un formulario accesible: nombre, correo electrónico,
+          tema/interés(esto con un select), casilla de aceptacióon y botón de
+          envío.
+        </p>
+      </section>
+    </main>
+    <footer>Copyright y enlaces secundarios</footer>
+  </body>
+</html>
